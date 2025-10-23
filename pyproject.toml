@@ -1,0 +1,14 @@
+    [build-system]
+    requires = ["setuptools >= 77.0.3"]
+    build-backend = "setuptools.build_meta"
+
+    [project]
+    name = "data_index_partitioner"
+    version = "0.1.0"
+    description = "A library to split data into K partitions, designed to avoid data leakage for forecasting problems which require a time history of sequential points for each prediction"
+    authors = [
+        { name = "Alexander Lozinski", email = "alozinski1@gmail.com" }
+    ]
+    dependencies = [
+        "numpy>=1.20",
+    ]
